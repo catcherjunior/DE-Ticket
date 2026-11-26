@@ -1,0 +1,20 @@
+name: TicketPlus
+options:
+  bundleIdPrefix: com.sussy
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  TicketPlus:
+    type: application
+    platform: iOS
+    sources:
+      - TicketPlus
+    info:
+      path: TicketPlus/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sussy.ticketplus
+        SWIFT_VERSION: "5.9"
+        CODE_SIGN_IDENTITY: ""
+        CODE_SIGNING_REQUIRED: NO
+        CODE_SIGNING_ALLOWED: NO
